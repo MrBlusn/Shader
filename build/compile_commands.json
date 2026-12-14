@@ -1,0 +1,164 @@
+[
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/ShaderApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ShaderApp.dir\\src\\1126.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\src\\1126.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/src/1126.cpp",
+  "output": "CMakeFiles/ShaderApp.dir/src/1126.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/ShaderApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ShaderApp.dir\\src\\Loader\\SceneLoader.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\src\\Loader\\SceneLoader.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/src/Loader/SceneLoader.cpp",
+  "output": "CMakeFiles/ShaderApp.dir/src/Loader/SceneLoader.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/ShaderApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ShaderApp.dir\\src\\Loader\\tinyxml2.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\src\\Loader\\tinyxml2.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/src/Loader/tinyxml2.cpp",
+  "output": "CMakeFiles/ShaderApp.dir/src/Loader/tinyxml2.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/ShaderApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ShaderApp.dir\\src\\Shader\\Camera.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\src\\Shader\\Camera.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/src/Shader/Camera.cpp",
+  "output": "CMakeFiles/ShaderApp.dir/src/Shader/Camera.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/ShaderApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ShaderApp.dir\\src\\Shader\\Disk.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\src\\Shader\\Disk.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/src/Shader/Disk.cpp",
+  "output": "CMakeFiles/ShaderApp.dir/src/Shader/Disk.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/ShaderApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ShaderApp.dir\\src\\Shader\\Light.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\src\\Shader\\Light.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/src/Shader/Light.cpp",
+  "output": "CMakeFiles/ShaderApp.dir/src/Shader/Light.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/ShaderApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ShaderApp.dir\\src\\Shader\\Material.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\src\\Shader\\Material.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/src/Shader/Material.cpp",
+  "output": "CMakeFiles/ShaderApp.dir/src/Shader/Material.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/ShaderApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ShaderApp.dir\\src\\Shader\\Primitive.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\src\\Shader\\Primitive.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/src/Shader/Primitive.cpp",
+  "output": "CMakeFiles/ShaderApp.dir/src/Shader/Primitive.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/ShaderApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ShaderApp.dir\\src\\Shader\\Renderer.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\src\\Shader\\Renderer.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/src/Shader/Renderer.cpp",
+  "output": "CMakeFiles/ShaderApp.dir/src/Shader/Renderer.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/ShaderApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ShaderApp.dir\\src\\Shader\\Scene.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\src\\Shader\\Scene.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/src/Shader/Scene.cpp",
+  "output": "CMakeFiles/ShaderApp.dir/src/Shader/Scene.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/ShaderApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ShaderApp.dir\\src\\Shader\\SceneObject.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\src\\Shader\\SceneObject.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/src/Shader/SceneObject.cpp",
+  "output": "CMakeFiles/ShaderApp.dir/src/Shader/SceneObject.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/ShaderApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ShaderApp.dir\\src\\Shader\\Sphere.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\src\\Shader\\Sphere.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/src/Shader/Sphere.cpp",
+  "output": "CMakeFiles/ShaderApp.dir/src/Shader/Sphere.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/ShaderApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ShaderApp.dir\\src\\Shader\\Triangle.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\src\\Shader\\Triangle.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/src/Shader/Triangle.cpp",
+  "output": "CMakeFiles/ShaderApp.dir/src/Shader/Triangle.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/ShaderApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ShaderApp.dir\\src\\Shader\\common.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\src\\Shader\\common.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/src/Shader/common.cpp",
+  "output": "CMakeFiles/ShaderApp.dir/src/Shader/common.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build/external/minifb",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DDEBUG -DMINIFB_STRETCH_AVX2 -DMINIFB_USE_X86_64_V2 -DUSE_OPENGL_API -D_DEBUG -D_WIN32_WINNT=0x0601 @CMakeFiles/minifb.dir/includes_C.rsp -g -std=c11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O0 -g -march=x86-64-v2 -o CMakeFiles\\minifb.dir\\src\\MiniFB_common.c.obj -c C:\\Users\\27410\\Desktop\\Shader\\external\\minifb\\src\\MiniFB_common.c",
+  "file": "C:/Users/27410/Desktop/Shader/external/minifb/src/MiniFB_common.c",
+  "output": "external/minifb/CMakeFiles/minifb.dir/src/MiniFB_common.c.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build/external/minifb",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DDEBUG -DMINIFB_STRETCH_AVX2 -DMINIFB_USE_X86_64_V2 -DUSE_OPENGL_API -D_DEBUG -D_WIN32_WINNT=0x0601 @CMakeFiles/minifb.dir/includes_CXX.rsp -g -std=c++11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O0 -g -march=x86-64-v2 -o CMakeFiles\\minifb.dir\\src\\MiniFB_cpp.cpp.obj -c C:\\Users\\27410\\Desktop\\Shader\\external\\minifb\\src\\MiniFB_cpp.cpp",
+  "file": "C:/Users/27410/Desktop/Shader/external/minifb/src/MiniFB_cpp.cpp",
+  "output": "external/minifb/CMakeFiles/minifb.dir/src/MiniFB_cpp.cpp.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build/external/minifb",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DDEBUG -DMINIFB_STRETCH_AVX2 -DMINIFB_USE_X86_64_V2 -DUSE_OPENGL_API -D_DEBUG -D_WIN32_WINNT=0x0601 @CMakeFiles/minifb.dir/includes_C.rsp -g -std=c11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O0 -g -march=x86-64-v2 -o CMakeFiles\\minifb.dir\\src\\MiniFB_cpu_x86.c.obj -c C:\\Users\\27410\\Desktop\\Shader\\external\\minifb\\src\\MiniFB_cpu_x86.c",
+  "file": "C:/Users/27410/Desktop/Shader/external/minifb/src/MiniFB_cpu_x86.c",
+  "output": "external/minifb/CMakeFiles/minifb.dir/src/MiniFB_cpu_x86.c.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build/external/minifb",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DDEBUG -DMINIFB_STRETCH_AVX2 -DMINIFB_USE_X86_64_V2 -DUSE_OPENGL_API -D_DEBUG -D_WIN32_WINNT=0x0601 @CMakeFiles/minifb.dir/includes_C.rsp -g -std=c11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O0 -g -march=x86-64-v2 -o CMakeFiles\\minifb.dir\\src\\MiniFB_internal.c.obj -c C:\\Users\\27410\\Desktop\\Shader\\external\\minifb\\src\\MiniFB_internal.c",
+  "file": "C:/Users/27410/Desktop/Shader/external/minifb/src/MiniFB_internal.c",
+  "output": "external/minifb/CMakeFiles/minifb.dir/src/MiniFB_internal.c.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build/external/minifb",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DDEBUG -DMINIFB_STRETCH_AVX2 -DMINIFB_USE_X86_64_V2 -DUSE_OPENGL_API -D_DEBUG -D_WIN32_WINNT=0x0601 @CMakeFiles/minifb.dir/includes_C.rsp -g -std=c11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O0 -g -march=x86-64-v2 -o CMakeFiles\\minifb.dir\\src\\MiniFB_stretch.c.obj -c C:\\Users\\27410\\Desktop\\Shader\\external\\minifb\\src\\MiniFB_stretch.c",
+  "file": "C:/Users/27410/Desktop/Shader/external/minifb/src/MiniFB_stretch.c",
+  "output": "external/minifb/CMakeFiles/minifb.dir/src/MiniFB_stretch.c.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build/external/minifb",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DDEBUG -DMINIFB_STRETCH_AVX2 -DMINIFB_USE_X86_64_V2 -DUSE_OPENGL_API -D_DEBUG -D_WIN32_WINNT=0x0601 @CMakeFiles/minifb.dir/includes_C.rsp -g -std=c11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O0 -g -march=x86-64-v3 -Wa,-muse-unaligned-vector-move -o CMakeFiles\\minifb.dir\\src\\MiniFB_stretch_avx2.c.obj -c C:\\Users\\27410\\Desktop\\Shader\\external\\minifb\\src\\MiniFB_stretch_avx2.c",
+  "file": "C:/Users/27410/Desktop/Shader/external/minifb/src/MiniFB_stretch_avx2.c",
+  "output": "external/minifb/CMakeFiles/minifb.dir/src/MiniFB_stretch_avx2.c.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build/external/minifb",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DDEBUG -DMINIFB_STRETCH_AVX2 -DMINIFB_USE_X86_64_V2 -DUSE_OPENGL_API -D_DEBUG -D_WIN32_WINNT=0x0601 @CMakeFiles/minifb.dir/includes_C.rsp -g -std=c11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O0 -g -march=x86-64-v2 -o CMakeFiles\\minifb.dir\\src\\MiniFB_stretch_neon.c.obj -c C:\\Users\\27410\\Desktop\\Shader\\external\\minifb\\src\\MiniFB_stretch_neon.c",
+  "file": "C:/Users/27410/Desktop/Shader/external/minifb/src/MiniFB_stretch_neon.c",
+  "output": "external/minifb/CMakeFiles/minifb.dir/src/MiniFB_stretch_neon.c.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build/external/minifb",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DDEBUG -DMINIFB_STRETCH_AVX2 -DMINIFB_USE_X86_64_V2 -DUSE_OPENGL_API -D_DEBUG -D_WIN32_WINNT=0x0601 @CMakeFiles/minifb.dir/includes_C.rsp -g -std=c11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O0 -g -march=x86-64-v2 -o CMakeFiles\\minifb.dir\\src\\MiniFB_stretch_sse2.c.obj -c C:\\Users\\27410\\Desktop\\Shader\\external\\minifb\\src\\MiniFB_stretch_sse2.c",
+  "file": "C:/Users/27410/Desktop/Shader/external/minifb/src/MiniFB_stretch_sse2.c",
+  "output": "external/minifb/CMakeFiles/minifb.dir/src/MiniFB_stretch_sse2.c.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build/external/minifb",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DDEBUG -DMINIFB_STRETCH_AVX2 -DMINIFB_USE_X86_64_V2 -DUSE_OPENGL_API -D_DEBUG -D_WIN32_WINNT=0x0601 @CMakeFiles/minifb.dir/includes_C.rsp -g -std=c11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O0 -g -march=x86-64-v2 -o CMakeFiles\\minifb.dir\\src\\MiniFB_timer.c.obj -c C:\\Users\\27410\\Desktop\\Shader\\external\\minifb\\src\\MiniFB_timer.c",
+  "file": "C:/Users/27410/Desktop/Shader/external/minifb/src/MiniFB_timer.c",
+  "output": "external/minifb/CMakeFiles/minifb.dir/src/MiniFB_timer.c.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build/external/minifb",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DDEBUG -DMINIFB_STRETCH_AVX2 -DMINIFB_USE_X86_64_V2 -DUSE_OPENGL_API -D_DEBUG -D_WIN32_WINNT=0x0601 @CMakeFiles/minifb.dir/includes_C.rsp -g -std=c11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O0 -g -march=x86-64-v2 -o CMakeFiles\\minifb.dir\\src\\MiniFB_utf8.c.obj -c C:\\Users\\27410\\Desktop\\Shader\\external\\minifb\\src\\MiniFB_utf8.c",
+  "file": "C:/Users/27410/Desktop/Shader/external/minifb/src/MiniFB_utf8.c",
+  "output": "external/minifb/CMakeFiles/minifb.dir/src/MiniFB_utf8.c.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build/external/minifb",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DDEBUG -DMINIFB_STRETCH_AVX2 -DMINIFB_USE_X86_64_V2 -DUSE_OPENGL_API -D_DEBUG -D_WIN32_WINNT=0x0601 @CMakeFiles/minifb.dir/includes_C.rsp -g -std=c11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O0 -g -march=x86-64-v2 -o CMakeFiles\\minifb.dir\\src\\gl\\MiniFB_GL.c.obj -c C:\\Users\\27410\\Desktop\\Shader\\external\\minifb\\src\\gl\\MiniFB_GL.c",
+  "file": "C:/Users/27410/Desktop/Shader/external/minifb/src/gl/MiniFB_GL.c",
+  "output": "external/minifb/CMakeFiles/minifb.dir/src/gl/MiniFB_GL.c.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build/external/minifb",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DDEBUG -DMINIFB_STRETCH_AVX2 -DMINIFB_USE_X86_64_V2 -DUSE_OPENGL_API -D_DEBUG -D_WIN32_WINNT=0x0601 @CMakeFiles/minifb.dir/includes_C.rsp -g -std=c11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O0 -g -march=x86-64-v2 -o CMakeFiles\\minifb.dir\\src\\windows\\WinMiniFB.c.obj -c C:\\Users\\27410\\Desktop\\Shader\\external\\minifb\\src\\windows\\WinMiniFB.c",
+  "file": "C:/Users/27410/Desktop/Shader/external/minifb/src/windows/WinMiniFB.c",
+  "output": "external/minifb/CMakeFiles/minifb.dir/src/windows/WinMiniFB.c.obj"
+},
+{
+  "directory": "C:/Users/27410/Desktop/Shader/build/external/minifb",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -DDEBUG -D_DEBUG -D_WIN32_WINNT=0x0601 @CMakeFiles/minifb_version_info.dir/includes_C.rsp -g -std=c11 -Wall -Wextra -Wno-switch -Wno-unused-function -Wno-unused-parameter -Wno-implicit-fallthrough -O0 -g -o CMakeFiles\\minifb_version_info.dir\\examples\\version_info.c.obj -c C:\\Users\\27410\\Desktop\\Shader\\external\\minifb\\examples\\version_info.c",
+  "file": "C:/Users/27410/Desktop/Shader/external/minifb/examples/version_info.c",
+  "output": "external/minifb/CMakeFiles/minifb_version_info.dir/examples/version_info.c.obj"
+}
+]

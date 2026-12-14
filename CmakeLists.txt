@@ -1,0 +1,33 @@
+cmake_minimum_required(VERSION 3.16)
+project(ShaderApp LANGUAGES CXX C)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# ==========================================
+# 1. 配置并编译第三方库 minifb
+# ==========================================
+# 关键：关闭 minifb 自带的几十个示例和测试，极大地加快编译速度
+set(MINIFB_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
+set(MINIFB_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+add_subdirectory(external/minifb)
+
+# ==========================================
+# 2. 收集源文件并生成可执行程序
+# ==========================================
+# 收集 src 目录下所有的 .cpp 文件
+# file(GLOB_RECURSE SOURCES "src/*.cpp")
+file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS "src/*.cpp")
+
+# 生成可执行文件 (必须先有这行，才能有后面的 TARGET 操作)
+add_executable(ShaderApp ${SOURCES})
+
+# ==========================================
+# 3. 配置头文件路径与链接库
+# ==========================================
+# 包含头文件目录 (用于找 GLM 和你自己写的头文件)
+target_include_directories(ShaderApp PRIVATE ${CMAKE_SOURCE_DIR}/include)
+
+# 链接 minifb 库
+target_link_libraries(ShaderApp PRIVATE minifb)
+

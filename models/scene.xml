@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scene>
+    <camera position="0 0 0"
+            target="0 0 1"
+            up="0 1 0"
+            fovDegrees="60"
+            near="0.1"
+            far="100" />
+
+    <objects>
+        <object position="0 0 5" rotationDegrees="0 0 0" scale="1">
+            <triangle p0="-1 -1 0" p1="1 1 0" p2="-1 1 0" />
+            <triangle p0="-1 -1 0" p1="1 1 0" p2="1 -1 0" />
+        </object>
+
+        <object position="1 1 5" rotationDegrees="0 0 0" scale="1">
+            <sphere radius="0.5" />
+        </object>
+    </objects>
+</scene>

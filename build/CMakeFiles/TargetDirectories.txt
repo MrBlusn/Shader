@@ -1,0 +1,15 @@
+C:/Users/27410/Desktop/Shader/build/CMakeFiles/ShaderApp.dir
+C:/Users/27410/Desktop/Shader/build/CMakeFiles/edit_cache.dir
+C:/Users/27410/Desktop/Shader/build/CMakeFiles/rebuild_cache.dir
+C:/Users/27410/Desktop/Shader/build/CMakeFiles/list_install_components.dir
+C:/Users/27410/Desktop/Shader/build/CMakeFiles/install.dir
+C:/Users/27410/Desktop/Shader/build/CMakeFiles/install/local.dir
+C:/Users/27410/Desktop/Shader/build/CMakeFiles/install/strip.dir
+C:/Users/27410/Desktop/Shader/build/external/minifb/CMakeFiles/minifb.dir
+C:/Users/27410/Desktop/Shader/build/external/minifb/CMakeFiles/minifb_version_info.dir
+C:/Users/27410/Desktop/Shader/build/external/minifb/CMakeFiles/edit_cache.dir
+C:/Users/27410/Desktop/Shader/build/external/minifb/CMakeFiles/rebuild_cache.dir
+C:/Users/27410/Desktop/Shader/build/external/minifb/CMakeFiles/list_install_components.dir
+C:/Users/27410/Desktop/Shader/build/external/minifb/CMakeFiles/install.dir
+C:/Users/27410/Desktop/Shader/build/external/minifb/CMakeFiles/install/local.dir
+C:/Users/27410/Desktop/Shader/build/external/minifb/CMakeFiles/install/strip.dir

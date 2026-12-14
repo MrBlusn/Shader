@@ -1,0 +1,140 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "OpenGL::GL::@1cec79d8ac2235ca3b9f",
+					"jsonFile" : "target-OpenGL__GL-Debug-97cc59717088967353ea.json",
+					"name" : "OpenGL::GL",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "OpenGL::GLU::@1cec79d8ac2235ca3b9f",
+					"jsonFile" : "target-OpenGL__GLU-Debug-9f8fdf889846faa7d131.json",
+					"name" : "OpenGL::GLU",
+					"projectIndex" : 1
+				}
+			],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-f040eec181a89de70dbe.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1
+					],
+					"build" : "external/minifb",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-external.minifb-Debug-886dd1d1c0154995d728.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "external/minifb",
+					"targetIndexes" : 
+					[
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ShaderApp",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0,
+						1
+					],
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "MiniFB",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ShaderApp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ShaderApp-Debug-d1aff22387a8cf2eab05.json",
+					"name" : "ShaderApp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "minifb::@1cec79d8ac2235ca3b9f",
+					"jsonFile" : "target-minifb-Debug-60111201b47b8a765c11.json",
+					"name" : "minifb",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "minifb_version_info::@1cec79d8ac2235ca3b9f",
+					"jsonFile" : "target-minifb_version_info-Debug-fb105a93e387b483226b.json",
+					"name" : "minifb_version_info",
+					"projectIndex" : 1
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/27410/Desktop/Shader/build",
+		"source" : "C:/Users/27410/Desktop/Shader"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	}
+}

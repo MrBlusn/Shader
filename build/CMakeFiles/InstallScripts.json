@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/27410/Desktop/Shader/build/cmake_install.cmake",
+		"C:/Users/27410/Desktop/Shader/build/external/minifb/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
